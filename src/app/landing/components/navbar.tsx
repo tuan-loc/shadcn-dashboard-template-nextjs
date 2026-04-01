@@ -38,7 +38,7 @@ import { ModeToggle } from "@/components/mode-toggle";
 import { useTheme } from "@/hooks/use-theme";
 
 const navigationItems = [
-  { name: "Home", href: "/landing" },
+  { name: "Home", href: "#hero" },
   { name: "Features", href: "#features" },
   { name: "Solutions", href: "#features", hasMegaMenu: true },
   { name: "Team", href: "#team" },
@@ -90,8 +90,10 @@ export function LandingNavbar() {
         {/* Logo */}
         <div className="flex items-center space-x-2">
           <Link
-            href="/landing"
+            href="#"
             className="flex items-center space-x-2 cursor-pointer"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             <Logo size={32} />
             <span className="font-bold">ShadcnStore</span>
