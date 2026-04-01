@@ -22,7 +22,10 @@ export function UserNav() {
           className="relative h-8 w-8 rounded-full cursor-pointer"
         >
           <Avatar className="h-9 w-9 cursor-pointer">
-            <AvatarImage src="/avatars/03.png" alt="@shadcn" />
+            <AvatarImage
+              src="https://notion-avatars.netlify.app/api/avatar/?preset=female-2"
+              alt="@shadcn"
+            />
             <AvatarFallback>SC</AvatarFallback>
           </Avatar>
         </Button>

@@ -76,10 +76,12 @@ export function RevenueBreakdown() {
   const id = "revenue-breakdown";
   const [activeCategory, setActiveCategory] = React.useState("sales");
 
-  const activeIndex = React.useMemo(
-    () => revenueData.findIndex((item) => item.category === activeCategory),
-    [activeCategory],
-  );
+  const activeIndex = React.useMemo(() => {
+    const index = revenueData.findIndex(
+      (item) => item.category === activeCategory,
+    );
+    return index === -1 ? 0 : index;
+  }, [activeCategory]);
 
   const categories = React.useMemo(
     () => revenueData.map((item) => item.category),
@@ -154,7 +156,6 @@ export function RevenueBreakdown() {
                   nameKey="category"
                   innerRadius={60}
                   strokeWidth={5}
-                  activeIndex={activeIndex}
                   activeShape={({
                     outerRadius = 0,
                     ...props
